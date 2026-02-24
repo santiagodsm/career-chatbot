@@ -1,0 +1,5 @@
+openai>=1.55.0
+gradio>=5.49.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+requests>=2.28.0
